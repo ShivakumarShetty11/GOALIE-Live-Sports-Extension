@@ -52,8 +52,8 @@ GOALIE classifies football commentary into 3 categories — `CURRENT`, `PAST`, a
 
 | Rank | Model               | Vectorizer          | Accuracy | F1 Score | CV Score (±std) | Time (s) |
 |------|---------------------|---------------------|----------|----------|------------------|----------|
-| 1    | Logistic Regression | TF-IDF (Char 2-5)   | 0.9966   | 0.9966   | 0.9959 ± 0.000   | 135.03   |
-| 2    | Random Forest       | TF-IDF (Char 2-5)   | 0.9873   | 0.9874   | 0.9889 ± 0.001   | 266.37   |
+| 1    | Logistic Regression | TF-IDF (Char 2-5)   | 0.9866   | 0.9866   | 0.9859 ± 0.000   | 135.03   |
+| 2    | Random Forest       | TF-IDF (Char 2-5)   | 0.9823   | 0.9823   | 0.9823 ± 0.001   | 266.37   |
 | 3    | Logistic Regression | Count (1-2gram)     | 0.9790   | 0.9790   | 0.9791 ± 0.001   | 21.72    |
 | 4    | Logistic Regression | TF-IDF (1-3gram)    | 0.9789   | 0.9789   | 0.9774 ± 0.001   | 17.25    |
 | 5    | Logistic Regression | TF-IDF (1-2gram)    | 0.9773   | 0.9773   | 0.9757 ± 0.001   | 15.50    |
@@ -70,9 +70,9 @@ GOALIE classifies football commentary into 3 categories — `CURRENT`, `PAST`, a
 ```text
 Model     : Logistic Regression
 Vectorizer: TF-IDF (Character-level, 2–5)
-Accuracy  : 0.9966
-F1 Score  : 0.9966
-CV Score  : 0.9959 ± 0.000
+Accuracy  : 0.9866
+F1 Score  : 0.9866
+CV Score  : 0.9859 ± 0.000
 ```
 ---
 
